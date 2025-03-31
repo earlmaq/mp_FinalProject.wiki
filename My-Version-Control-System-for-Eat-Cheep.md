@@ -20,7 +20,6 @@ Git allows multiple developers to work on different features simultaneously with
    * Pull requests enable code review, maintaining code quality.
 
 3.  Seamless Collaboration and CI/CD Integration
-
    * GitHub integrates with CI/CD tools (like GitHub Actions) for automated testing and deployment.
 
    * Issue tracking, pull requests, and project boards help streamline the development workflow.
