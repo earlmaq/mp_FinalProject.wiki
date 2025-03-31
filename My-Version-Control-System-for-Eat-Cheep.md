@@ -10,17 +10,18 @@ Git allows multiple developers to work on different features simultaneously with
 
 1. Distributed Version Control
 
-* Every developer has a full copy of the repository, reducing risks of data loss.
+   * Every developer has a full copy of the repository, reducing risks of data loss.
 
-* Branching and Merging
+   * Git allows multiple developers to work on different features simultaneously without conflicts.
 
-2. Feature branches allow us to develop and test features separately before merging into the main branch.
+2. Branching and Merging
+   * Feature branches allow us to develop and test features separately before merging into the main branch.
 
-* Pull requests enable code review, maintaining code quality.
+   * Pull requests enable code review, maintaining code quality.
 
 3.  Seamless Collaboration and CI/CD Integration
 
-* GitHub integrates with CI/CD tools (like GitHub Actions) for automated testing and deployment.
+   * GitHub integrates with CI/CD tools (like GitHub Actions) for automated testing and deployment.
 
-* Issue tracking, pull requests, and project boards help streamline the development workflow.
+   * Issue tracking, pull requests, and project boards help streamline the development workflow.
 
